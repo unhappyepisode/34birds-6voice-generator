@@ -1,0 +1,846 @@
+<REAPER_PROJECT 0.1 "7.86/linux-x86_64" 1798294612 0
+  <NOTES 0 2
+  >
+  RIPPLE 0 0
+  GROUPOVERRIDE 0 0 0 0
+  AUTOXFADE 129
+  ENVATTACH 3
+  POOLEDENVATTACH 0
+  TCPUIFLAGS 0
+  MIXERUIFLAGS 11 48 0
+  ENVFADESZ10 40
+  PEAKGAIN 1
+  FEEDBACK 0
+  PANLAW 1
+  PROJOFFS 0 0 0
+  MAXPROJLEN 0 0
+  GRID 3199 8 1 8 1 0 0 0
+  TIMEMODE 1 5 -1 30 0 0 -1 0
+  VIDEO_CONFIG 0 0 65792
+  PANMODE 3
+  PANLAWFLAGS 3
+  CURSOR 0
+  ZOOM 42 0 0
+  VZOOMEX 6 0
+  USE_REC_CFG 0
+  RECMODE 1
+  SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
+  LOOP 0
+  LOOPGRAN 0 4
+  RECORD_PATH "Media" ""
+  <RECORD_CFG
+    ZXZhdxgAAQ==
+  >
+  <APPLYFX_CFG
+  >
+  RENDER_FILE ""
+  RENDER_FMT 0 2 48000
+  RENDER_1X 0 0
+  RENDER_RANGE 0 0 22 0 1000
+  RENDER_RESAMPLE 3 0 1
+  RENDER_ADDTOPROJ 0
+  RENDER_STEMS 0
+  RENDER_DITHER 0
+  RENDER_TRIM 0.000001 0.000001 0 0
+  TIMELOCKMODE 1
+  TEMPOENVLOCKMODE 1
+  ITEMMIX 1
+  DEFPITCHMODE 589824 0
+  TAKELANE 1
+  SAMPLERATE 48000 1 0
+  <RENDER_CFG
+    ZXZhdxgAAQ==
+  >
+  LOCK 1
+  <METRONOME 6 2
+    VOL 0.25 0.125
+    BEATLEN 4
+    FREQ 1760 880 1
+    SAMPLES "" "" "" ""
+    SPLIGNORE 0 0
+    SPLDEF 2 660 "" 0 ""
+    SPLDEF 3 440 "" 0 ""
+    PATTERN 0 169
+    PATTERNSTR ABBB
+    MULT 1
+  >
+  GLOBAL_AUTO -1
+  TEMPO 120 4 4 0
+  PLAYRATE 1 0 0.25 4
+  SELECTION 0 0
+  SELECTION2 0 0
+  MASTERAUTOMODE 0
+  MASTERTRACKHEIGHT 0 0
+  MASTERPEAKCOL 16576
+  MASTERMUTESOLO 0
+  MASTERTRACKVIEW 0 0.6667 0.5 0.5 0 0 0 0 0 0 0 0 0 0 1
+  MASTERHWOUT 0 0 1 0 0 0 0 -1
+  MASTER_NCH 2 2
+  MASTER_VOLUME 1 0 -1 -1 1
+  MASTER_PANMODE 3
+  MASTER_PANLAWFLAGS 3
+  MASTER_FX 1
+  MASTER_TRACKID {8ED45BB2-752E-F280-B40D-6EE027274D13}
+  MASTER_SEL 0
+  <MASTERPLAYSPEEDENV
+    EGUID {DEFBAB30-E362-07B5-0EE2-1155AF16147C}
+    ACT 0 -1
+    VIS 0 1 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 0 -1 -1
+  >
+  <TEMPOENVEX
+    EGUID {357E6A3D-4C9B-6B38-E0E7-0EB8B5AD41F6}
+    ACT 1 -1
+    VIS 1 0 1
+    LANEHEIGHT 0 0
+    ARM 0
+    DEFSHAPE 1 -1 -1
+  >
+  RULERHEIGHT 86 86
+  RULERLANE 1 4 "" 0 -1 0
+  RULERLANE 2 8 "" 0 -1 0
+  MARKER 1 0.22 "Call" 0 0 1
+  MARKER 2 1.22 "Answer" 0 0 1
+  MARKER 3 2.1 "Roll call" 0 0 1
+  MARKER 4 4.05 "Choir" 0 0 1
+  MARKER 5 10.25 "Unison" 0 0 1
+  MARKER 6 12.3 "Takeoff" 0 0 1
+  MARKER 7 18.18 "One more" 0 0 1
+  <PROJBAY
+  >
+  <TRACK {17B13D54-65D9-DD92-E567-897C14256EFB}
+    NAME "Raw Six / Murmuration"
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 64
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {17B13D54-65D9-DD92-E567-897C14256EFB}
+    PERF 0
+    MIDIOUT -1 -1
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS Patch34_Raw_Six.jsfx ""
+        0 46 0 0 98 0 1 196 0 0 392 0 1 294 0 0 622 0 0 784 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      <JS_SER
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+      >
+      MULTIFXLINK 0
+      FLOAT 112 140 1014 621
+      FXID {EC9DB76F-BE6C-D818-19CB-D9DBBBFF2F5A}
+      <PARMENV 0 0 1 0.5 "Output / Raw Six"
+        EGUID {4133FD45-2FF4-5B30-96C1-8A9E0BF5B8DE}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 1 -1 -1
+        PT 0 0 1
+        PT 0.08 1 1
+        PT 19.45 0 1
+      >
+      <PARMENV 1 0 127 63.5 "Master / Raw Six"
+        EGUID {4BFB875A-F987-574E-BA93-E9DF6CC110C8}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 46 0
+        PT 3.94 46 0
+        PT 4.04 19 0
+        PT 4.31 23 0
+        PT 4.65 36 0
+        PT 5.5 54 0
+        PT 9.25 52 0
+        PT 11.7 44 0
+        PT 12.3 38 0
+        PT 14 50 0
+        PT 16.6 43 0
+        PT 17.4 42 0
+        PT 18 46 0
+      >
+      <PARMENV 3 0 4 2 "Waveform / Raw Six"
+        EGUID {61ED6E44-95FB-5F3F-9496-1828521EC9A3}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 1 -1 -1
+        PT 0 0 1
+        PT 2.022 0 1
+        PT 3.96 0 1
+      >
+      <PARMENV 4 20 7000 3510 "Freq / Raw Six"
+        EGUID {AAB21945-A3A4-5E44-9158-659D2D2805D1}
+        ACT 1 -1
+        VIS 1 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 98 0
+        PT 2.005 98 0
+        PT 2.03 220 0
+        PT 2.1 220 0
+        PT 2.1975 100 0
+        PT 2.295 87 0
+        PT 2.3925 77 0
+        PT 2.49 62 0
+        PT 3.965 62 0
+        PT 3.99 89.67 0
+        PT 4.17 98 0
+        PT 6.22 98 0
+        PT 6.355 82 0
+        PT 7.54 82 0
+        PT 7.675 73 0
+        PT 8.23 73 0
+        PT 8.365 65 0
+        PT 9.46 65 0
+        PT 9.595 98 0
+        PT 10.25 98 0
+        PT 10.8 122.99 0
+        PT 11.65 217 0
+        PT 12.23 217 0
+        PT 12.9 195.22 0
+        PT 13.72 43 0
+        PT 14.6 75 0
+        PT 15.3 122.25 0
+        PT 16.23 218.25 0
+        PT 16.85 525 0
+        PT 17.13 825 0
+      >
+      <PARMENV 5 0 127 63.5 "Vol / Raw Six"
+        EGUID {57630563-BB83-5571-913A-FD4CBCD96066}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 0 0
+        PT 2.1 0 0
+        PT 2.1624 56 0
+        PT 2.3106 44.8 0
+        PT 2.412 25.76 0
+        PT 2.49 0 0
+        PT 4.05 0 0
+        PT 4.14 84.15 0
+        PT 4.49 99 0
+        PT 6.05 82.17 0
+        PT 6.14 67.32 0
+        PT 6.38 99 0
+        PT 6.78 81.18 0
+        PT 7.46 67.32 0
+        PT 7.7 99 0
+        PT 8.1 81.18 0
+        PT 8.15 67.32 0
+        PT 8.39 99 0
+        PT 8.79 81.18 0
+        PT 9.38 67.32 0
+        PT 9.62 99 0
+        PT 10.02 81.18 0
+        PT 10.3 84.15 0
+        PT 11.28 94.05 0
+        PT 11.92 59.4 0
+        PT 12.25 69.3 0
+        PT 13.5 93.06 0
+        PT 14.4 99 0
+        PT 15.9 82.17 0
+        PT 16.45 62.37 0
+        PT 17.19 0 0
+      >
+      <PARMENV 6 0 4 2 "Waveform / Raw Six"
+        EGUID {D7C21EF6-5841-5B29-A26F-2D470D241165}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 1 -1 -1
+        PT 0 1 1
+        PT 2.382 1 1
+        PT 4.25 1 1
+      >
+      <PARMENV 7 20 7000 3510 "Freq / Raw Six"
+        EGUID {62F08C2C-1D9F-55E9-9EC7-2BE2FB27D80B}
+        ACT 1 -1
+        VIS 1 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 196 0
+        PT 2.39 196 0
+        PT 2.46 196 0
+        PT 2.56333 294 0
+        PT 2.66667 287 0
+        PT 2.77 210 0
+        PT 4.255 210 0
+        PT 4.28 134.505 0
+        PT 4.46 147 0
+        PT 6.244 147 0
+        PT 6.379 165 0
+        PT 7.564 165 0
+        PT 7.699 146 0
+        PT 8.254 146 0
+        PT 8.389 131 0
+        PT 9.484 131 0
+        PT 9.619 147 0
+        PT 10.25 147 0
+        PT 10.8 162.12 0
+        PT 11.65 219 0
+        PT 12.23 219 0
+        PT 12.9 199.28 0
+        PT 13.72 72 0
+        PT 14.6 108 0
+        PT 15.3 176.04 0
+        PT 16.23 314.28 0
+        PT 16.85 756 0
+        PT 17.13 1188 0
+      >
+      <PARMENV 8 0 127 63.5 "Vol / Raw Six"
+        EGUID {BB548C4B-2AD6-5247-8FEA-162E16546CCB}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 0 0
+        PT 2.46 0 0
+        PT 2.5096 44 0
+        PT 2.6274 35.2 0
+        PT 2.708 20.24 0
+        PT 2.77 0 0
+        PT 4.34 0 0
+        PT 4.43 68 0
+        PT 4.78 80 0
+        PT 6.05 66.4 0
+        PT 6.164 54.4 0
+        PT 6.404 80 0
+        PT 6.804 65.6 0
+        PT 7.484 54.4 0
+        PT 7.724 80 0
+        PT 8.124 65.6 0
+        PT 8.174 54.4 0
+        PT 8.414 80 0
+        PT 8.814 65.6 0
+        PT 9.404 54.4 0
+        PT 9.644 80 0
+        PT 10.044 65.6 0
+        PT 10.3 68 0
+        PT 11.28 76 0
+        PT 11.92 48 0
+        PT 12.25 56 0
+        PT 13.5 75.2 0
+        PT 14.4 80 0
+        PT 15.9 66.4 0
+        PT 16.45 50.4 0
+        PT 17.34 0 0
+      >
+      <PARMENV 9 0 4 2 "Waveform / Raw Six"
+        EGUID {DB2DE732-9E58-5D03-87E5-8769A884664A}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 1 -1 -1
+        PT 0 0 1
+        PT 0.142 0 1
+        PT 0.592 0 1
+        PT 2.652 0 1
+        PT 4.54 0 1
+        PT 14.952 0 1
+        PT 15.882 0 1
+      >
+      <PARMENV 10 20 7000 3510 "Freq / Raw Six"
+        EGUID {9B537B04-82B8-5667-99FA-08435BA15433}
+        ACT 1 -1
+        VIS 1 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 392 0
+        PT 0.125 392 0
+        PT 0.15 570 0
+        PT 0.22 570 0
+        PT 0.3 950 0
+        PT 0.38 1228 0
+        PT 0.46 1090 0
+        PT 0.54 860 0
+        PT 0.6 830 0
+        PT 0.67 830 0
+        PT 0.74667 1270 0
+        PT 0.82333 1510 0
+        PT 0.9 1430 0
+        PT 2.635 1430 0
+        PT 2.66 270 0
+        PT 2.73 270 0
+        PT 2.865 422 0
+        PT 3 392 0
+        PT 4.545 392 0
+        PT 4.57 201.3 0
+        PT 4.75 220 0
+        PT 6.268 220 0
+        PT 6.403 247 0
+        PT 7.588 247 0
+        PT 7.723 220 0
+        PT 8.278 220 0
+        PT 8.413 196 0
+        PT 9.508 196 0
+        PT 9.643 220 0
+        PT 10.25 220 0
+        PT 10.8 220 0
+        PT 11.65 220 0
+        PT 12.23 220 0
+        PT 12.9 223.64 0
+        PT 13.72 246 0
+        PT 14.6 610 0
+        PT 14.91 262.3 0
+        PT 14.96 411 0
+        PT 15.03 411 0
+        PT 15.14 658 0
+        PT 15.25 910 0
+        PT 15.36 1270 0
+        PT 15.47 900 0
+        PT 15.865 900 0
+        PT 15.89 330 0
+        PT 15.96 330 0
+        PT 16.1175 710 0
+        PT 16.275 1400 0
+        PT 16.4325 1940 0
+        PT 16.59 1540 0
+      >
+      <PARMENV 11 0 127 63.5 "Vol / Raw Six"
+        EGUID {CE85D035-325C-5CF4-A453-DE900A59D416}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 0 0
+        PT 0.22 0 0
+        PT 0.2712 49 0
+        PT 0.3928 39.2 0
+        PT 0.476 22.54 0
+        PT 0.54 0 0
+        PT 0.67 0 0
+        PT 0.7068 40 0
+        PT 0.7942 32 0
+        PT 0.854 18.4 0
+        PT 0.9 0 0
+        PT 2.73 0 0
+        PT 2.7732 45 0
+        PT 2.8758 36 0
+        PT 2.946 20.7 0
+        PT 3 0 0
+        PT 4.63 0 0
+        PT 4.72 73.95 0
+        PT 5.07 87 0
+        PT 6.05 72.21 0
+        PT 6.188 59.16 0
+        PT 6.428 87 0
+        PT 6.828 71.34 0
+        PT 7.508 59.16 0
+        PT 7.748 87 0
+        PT 8.148 71.34 0
+        PT 8.198 59.16 0
+        PT 8.438 87 0
+        PT 8.838 71.34 0
+        PT 9.428 59.16 0
+        PT 9.668 87 0
+        PT 10.068 71.34 0
+        PT 10.3 73.95 0
+        PT 11.28 82.65 0
+        PT 11.92 52.2 0
+        PT 12.25 60.9 0
+        PT 13.5 81.78 0
+        PT 14.4 49.59 0
+        PT 14.95 0 0
+        PT 15.03 0 0
+        PT 15.1004 55 0
+        PT 15.2676 44 0
+        PT 15.382 25.3 0
+        PT 15.47 0 0
+        PT 15.96 0 0
+        PT 16.0608 49 0
+        PT 16.3002 39.2 0
+        PT 16.464 22.54 0
+        PT 16.59 0 0
+      >
+      <PARMENV 12 0 4 2 "Waveform / Raw Six"
+        EGUID {AD8D8F34-D0C0-5DEC-A0F2-9F926B33A25F}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 1 -1 -1
+        PT 0 1 1
+        PT 2.892 1 1
+        PT 4.83 1 1
+        PT 15.192 0 1
+        PT 16.062 0 1
+      >
+      <PARMENV 13 20 7000 3510 "Freq / Raw Six"
+        EGUID {C9B635AF-802C-5AB0-B650-66777F05B65B}
+        ACT 1 -1
+        VIS 1 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 294 0
+        PT 2.875 294 0
+        PT 2.9 350 0
+        PT 2.97 350 0
+        PT 3.09 590 0
+        PT 3.21 520 0
+        PT 4.835 520 0
+        PT 4.86 269.01 0
+        PT 5.04 294 0
+        PT 6.292 294 0
+        PT 6.427 294 0
+        PT 7.612 294 0
+        PT 7.747 277 0
+        PT 8.302 277 0
+        PT 8.437 294 0
+        PT 9.532 294 0
+        PT 9.667 294 0
+        PT 10.25 294 0
+        PT 10.8 278.67 0
+        PT 11.65 221 0
+        PT 12.23 221 0
+        PT 12.9 255.84 0
+        PT 13.72 476 0
+        PT 14.6 1300 0
+        PT 14.91 559 0
+        PT 15.175 559 0
+        PT 15.2 730 0
+        PT 15.27 730 0
+        PT 15.41 1500 0
+        PT 15.55 1240 0
+        PT 15.69 675 0
+        PT 15.83 460 0
+        PT 16.045 460 0
+        PT 16.07 395 0
+        PT 16.14 395 0
+        PT 16.296 645 0
+        PT 16.452 1230 0
+        PT 16.608 2080 0
+        PT 16.764 2740 0
+        PT 16.92 1440 0
+      >
+      <PARMENV 14 0 127 63.5 "Vol / Raw Six"
+        EGUID {C8DF0ACF-7B03-5C3C-B16A-04A46B489D03}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 0 0
+        PT 2.97 0 0
+        PT 3.0084 37 0
+        PT 3.0996 29.6 0
+        PT 3.162 17.02 0
+        PT 3.21 0 0
+        PT 4.92 0 0
+        PT 5.01 45.05 0
+        PT 5.36 53 0
+        PT 6.05 43.99 0
+        PT 6.212 36.04 0
+        PT 6.452 53 0
+        PT 6.852 43.46 0
+        PT 7.532 36.04 0
+        PT 7.772 53 0
+        PT 8.172 43.46 0
+        PT 8.222 36.04 0
+        PT 8.462 53 0
+        PT 8.862 43.46 0
+        PT 9.452 36.04 0
+        PT 9.692 53 0
+        PT 10.092 43.46 0
+        PT 10.3 45.05 0
+        PT 11.28 50.35 0
+        PT 11.92 31.8 0
+        PT 12.25 37.1 0
+        PT 13.5 49.82 0
+        PT 14.4 30.21 0
+        PT 14.95 0 0
+        PT 15.27 0 0
+        PT 15.3596 49 0
+        PT 15.5724 39.2 0
+        PT 15.718 22.54 0
+        PT 15.83 0 0
+        PT 16.14 0 0
+        PT 16.2648 35 0
+        PT 16.5612 28 0
+        PT 16.764 16.1 0
+        PT 16.92 0 0
+      >
+      <PARMENV 15 0 4 2 "Waveform / Raw Six"
+        EGUID {497BF5B9-D6AA-531D-804D-4D5E031C0D87}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 1 -1 -1
+        PT 0 0 1
+        PT 1.142 1 1
+        PT 1.612 1 1
+        PT 3.132 0 1
+        PT 5.12 0 1
+        PT 12.425 4 1
+        PT 18.102 0 1
+        PT 18.522 0 1
+      >
+      <PARMENV 16 20 7000 3510 "Freq / Raw Six"
+        EGUID {7EF34AF3-400F-54D1-B50F-EF176C984226}
+        ACT 1 -1
+        VIS 1 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 622 0
+        PT 1.125 622 0
+        PT 1.15 820 0
+        PT 1.22 820 0
+        PT 1.31 520 0
+        PT 1.4 420 0
+        PT 1.49 410 0
+        PT 1.58 460 0
+        PT 1.62 505 0
+        PT 1.69 505 0
+        PT 1.77333 690 0
+        PT 1.85667 574 0
+        PT 1.94 420 0
+        PT 3.115 420 0
+        PT 3.14 580 0
+        PT 3.21 580 0
+        PT 3.335 890 0
+        PT 3.46 785 0
+        PT 5.125 785 0
+        PT 5.15 338.55 0
+        PT 5.33 370 0
+        PT 6.316 370 0
+        PT 6.451 392 0
+        PT 7.636 392 0
+        PT 7.771 330 0
+        PT 8.326 330 0
+        PT 8.461 370 0
+        PT 9.556 370 0
+        PT 9.691 370 0
+        PT 10.25 370 0
+        PT 10.8 339.13 0
+        PT 11.65 223 0
+        PT 12.23 223 0
+        PT 12.45 110 0
+        PT 13.46 580 0
+        PT 14.62 2450 0
+        PT 15.28 540 0
+        PT 16.08 3200 0
+        PT 16.92 245 0
+        PT 18.085 245 0
+        PT 18.11 545 0
+        PT 18.18 545 0
+        PT 18.2475 935 0
+        PT 18.315 1210 0
+        PT 18.3825 960 0
+        PT 18.45 795 0
+        PT 18.53 795 0
+        PT 18.6 795 0
+        PT 18.692 1080 0
+        PT 18.784 990 0
+        PT 18.876 605 0
+        PT 18.968 518 0
+        PT 19.06 494 0
+      >
+      <PARMENV 17 0 127 63.5 "Vol / Raw Six"
+        EGUID {DE447BCD-0B6E-56BB-98BE-5D8E7A9589E6}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 0 0
+        PT 1.22 0 0
+        PT 1.2776 39 0
+        PT 1.4144 31.2 0
+        PT 1.508 17.94 0
+        PT 1.58 0 0
+        PT 1.69 0 0
+        PT 1.73 36 0
+        PT 1.825 28.8 0
+        PT 1.89 16.56 0
+        PT 1.94 0 0
+        PT 3.21 0 0
+        PT 3.25 39 0
+        PT 3.345 31.2 0
+        PT 3.41 17.94 0
+        PT 3.46 0 0
+        PT 5.21 0 0
+        PT 5.3 54.4 0
+        PT 5.65 64 0
+        PT 6.05 53.12 0
+        PT 6.236 43.52 0
+        PT 6.476 64 0
+        PT 6.876 52.48 0
+        PT 7.556 43.52 0
+        PT 7.796 64 0
+        PT 8.196 52.48 0
+        PT 8.246 43.52 0
+        PT 8.486 64 0
+        PT 8.886 52.48 0
+        PT 9.476 43.52 0
+        PT 9.716 64 0
+        PT 10.116 52.48 0
+        PT 10.3 54.4 0
+        PT 11.28 60.8 0
+        PT 11.92 38.4 0
+        PT 12.25 44.8 0
+        PT 12.38 0 0
+        PT 12.48 0 0
+        PT 13.4 32 0
+        PT 14.34 81 0
+        PT 15.2 64 0
+        PT 16.1 96 0
+        PT 16.95 0 0
+        PT 18.18 0 0
+        PT 18.2232 36 0
+        PT 18.3258 28.8 0
+        PT 18.396 16.56 0
+        PT 18.45 0 0
+        PT 18.6 0 0
+        PT 18.6736 35 0
+        PT 18.8484 28 0
+        PT 18.968 16.1 0
+        PT 19.06 0 0
+      >
+      <PARMENV 18 0 4 2 "Waveform / Raw Six"
+        EGUID {7ADB5F88-EF34-58D3-88F6-78594758526B}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 1 -1 -1
+        PT 0 0 1
+        PT 3.392 0 1
+        PT 5.41 0 1
+        PT 15.422 0 1
+        PT 16.402 0 1
+      >
+      <PARMENV 19 20 7000 3510 "Freq / Raw Six"
+        EGUID {A7E55CA4-3006-552B-BDD1-D9E6100FD4D0}
+        ACT 1 -1
+        VIS 1 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 784 0
+        PT 3.375 784 0
+        PT 3.4 780 0
+        PT 3.47 780 0
+        PT 3.585 1318 0
+        PT 3.7 1190 0
+        PT 3.815 984 0
+        PT 3.93 990 0
+        PT 5.415 990 0
+        PT 5.44 452.01 0
+        PT 5.62 494 0
+        PT 6.34 494 0
+        PT 6.475 494 0
+        PT 7.66 494 0
+        PT 7.795 494 0
+        PT 8.35 494 0
+        PT 8.485 440 0
+        PT 9.58 440 0
+        PT 9.715 494 0
+        PT 10.25 494 0
+        PT 10.8 437.3 0
+        PT 11.65 224 0
+        PT 12.23 224 0
+        PT 12.9 347.4 0
+        PT 13.72 1130 0
+        PT 14.6 2180 0
+        PT 14.91 937.4 0
+        PT 15.405 937.4 0
+        PT 15.43 470 0
+        PT 15.5 470 0
+        PT 15.6325 890 0
+        PT 15.765 1530 0
+        PT 15.8975 1110 0
+        PT 16.03 874 0
+        PT 16.385 874 0
+        PT 16.41 830 0
+        PT 16.48 830 0
+        PT 16.6425 1440 0
+        PT 16.805 2170 0
+        PT 16.9675 3300 0
+        PT 17.13 2980 0
+      >
+      <PARMENV 20 0 127 63.5 "Vol / Raw Six"
+        EGUID {8804DBF5-FDB1-5F0F-9E67-91145C701B7E}
+        ACT 1 -1
+        VIS 0 1 1
+        LANEHEIGHT 57 0
+        ARM 0
+        DEFSHAPE 0 -1 -1
+        PT 0 0 0
+        PT 3.47 0 0
+        PT 3.5436 42 0
+        PT 3.7184 33.6 0
+        PT 3.838 19.32 0
+        PT 3.93 0 0
+        PT 5.5 0 0
+        PT 5.59 45.05 0
+        PT 5.94 53 0
+        PT 6.05 43.99 0
+        PT 6.26 36.04 0
+        PT 6.5 53 0
+        PT 6.9 43.46 0
+        PT 7.58 36.04 0
+        PT 7.82 53 0
+        PT 8.22 43.46 0
+        PT 8.27 36.04 0
+        PT 8.51 53 0
+        PT 8.91 43.46 0
+        PT 9.5 36.04 0
+        PT 9.74 53 0
+        PT 10.14 43.46 0
+        PT 10.3 45.05 0
+        PT 11.28 50.35 0
+        PT 11.92 31.8 0
+        PT 12.25 37.1 0
+        PT 13.5 49.82 0
+        PT 14.4 30.21 0
+        PT 14.95 0 0
+        PT 15.5 0 0
+        PT 15.5848 40 0
+        PT 15.7862 32 0
+        PT 15.924 18.4 0
+        PT 16.03 0 0
+        PT 16.48 0 0
+        PT 16.584 29 0
+        PT 16.831 23.2 0
+        PT 17 13.34 0
+        PT 17.13 0 0
+      >
+      WAK 0 0
+    >
+  >
+>

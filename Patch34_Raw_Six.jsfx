@@ -1,55 +1,60 @@
 desc:Raw Six
-// @version 1.0.0
+// @version 1.1.0
 // @author Aleksei Vorobev / Patch34
 // @link
 //   GitHub repository https://github.com/patch-34/raw-six
 // @about
 //   Six-voice JSFX generator with an output-recording track template.
+// @changelog
+//   Add the animated Choir panel, voice toggles and numeric controls.
 // @provides
+//   Patch34_Raw_Six_Choir.png
 //   [tracktpl] Raw_Six_Track_Template.resource > Patch34_Raw_Six.RTrackTemplate
 //
 // Raw Six
 // Six-voice signal generator for minimal sound design — waveform, frequency, volume per voice.
 //
 
-///////////////////////////////////////////////////////////////
+filename:0,Patch34_Raw_Six_Choir.png
 // GLOBAL
-slider1:0<0,1,1{Muted,On}>Output
-slider2:0<0,127,1>Master
-slider3:0<0,1,1{Off,Semitone}>Quantize
+slider1:0<0,1,1{Muted,On}>-Output
+slider2:13<0,127,1>-Master
+slider3:0<0,1,1{Off,Semitone}>-Quantize
 
 // VOICE 01
-slider4:0<0,4,1{Sine,Tri,Square,Saw,Noise}>01. Waveform
-slider5:440<20,7000,1>Freq
-slider6:0<0,127,1>Vol
+slider4:0<0,4,1{Sine,Tri,Square,Saw,Noise}>-01. Waveform
+slider5:110<20,7000,1>-Freq
+slider6:86<0,127,1>-Vol
 
 // VOICE 02
-slider7:0<0,4,1{Sine,Tri,Square,Saw,Noise}>02. Waveform
-slider8:440<20,7000,1>Freq
-slider9:0<0,127,1>Vol
+slider7:1<0,4,1{Sine,Tri,Square,Saw,Noise}>-02. Waveform
+slider8:165<20,7000,1>-Freq
+slider9:61<0,127,1>-Vol
 
 // VOICE 03
-slider10:0<0,4,1{Sine,Tri,Square,Saw,Noise}>03. Waveform
-slider11:440<20,7000,1>Freq
-slider12:0<0,127,1>Vol
+slider10:2<0,4,1{Sine,Tri,Square,Saw,Noise}>-03. Waveform
+slider11:220<20,7000,1>-Freq
+slider12:29<0,127,1>-Vol
 
 // VOICE 04
-slider13:0<0,4,1{Sine,Tri,Square,Saw,Noise}>04. Waveform
-slider14:440<20,7000,1>Freq
-slider15:0<0,127,1>Vol
+slider13:3<0,4,1{Sine,Tri,Square,Saw,Noise}>-04. Waveform
+slider14:330<20,7000,1>-Freq
+slider15:17<0,127,1>-Vol
 
 // VOICE 05
-slider16:0<0,4,1{Sine,Tri,Square,Saw,Noise}>05. Waveform
-slider17:440<20,7000,1>Freq
-slider18:0<0,127,1>Vol
+slider16:4<0,4,1{Sine,Tri,Square,Saw,Noise}>-05. Waveform
+slider17:1200<20,7000,1>-Freq
+slider18:12<0,127,1>-Vol
 
 // VOICE 06
-slider19:0<0,4,1{Sine,Tri,Square,Saw,Noise}>06. Waveform
-slider20:440<20,7000,1>Freq
-slider21:0<0,127,1>Vol
+slider19:0<0,4,1{Sine,Tri,Square,Saw,Noise}>-06. Waveform
+slider20:441<20,7000,1>-Freq
+slider21:45<0,127,1>-Vol
 
 
 @init
+gfx_ext_retina=1;
+
 two_pi = 2*$pi;
 
 // phases 0..1
@@ -198,7 +203,7 @@ function lp_gain_comp(a) local(g) (
 );
 
 
-@slider
+function refresh_voices() (
 out_on = slider1;
 master = slider2/127;
 qmode  = slider3;
@@ -246,6 +251,16 @@ active += (v6 > 0) ? 1 : 0;
 active < 1 ? (active = 1;) : active;
 norm_target = 1/active;
 
+
+);
+@slider
+refresh_voices();
+
+@block
+ui_revision != audio_revision ? (
+ audio_revision=ui_revision;
+ refresh_voices();
+);
 
 @sample
 // fade gate
@@ -381,3 +396,169 @@ out_on == 0 ? (
   ph6 += inc6; ph6 -= floor(ph6);
 );
 
+
+
+@serialize
+file_mem(0, 1200, 6);
+
+@gfx 944 592
+function ink() (gfx_set(.125,.106,.082,1););
+function red() (gfx_set(.812,.204,.098,1););
+function paper() (gfx_set(1,.898,.60,1););
+function box(x,y,w,h) (gfx_rect(ox+x*sc,oy+y*sc,w*sc,h*sc,1););
+function disc(x,y,r) (gfx_circle(ox+x*sc,oy+y*sc,r*sc,1,1););
+function ln(x,y,x2,y2) (gfx_line(ox+x*sc,oy+y*sc,ox+x2*sc,oy+y2*sc,1););
+function label(x,y,font,txt) local(tw,th) (
+ gfx_setfont(font); gfx_measurestr(txt,tw,th);
+ gfx_x=floor(ox+x*sc-tw/2+.5); gfx_y=floor(oy+y*sc-th/2+.5); gfx_drawstr(txt);
+);
+function trimv(x,a,b) (min(b,max(a,x)););
+function inside(x,y,w,h) (mx>=x && mx<x+w && my>=y && my<y+h;);
+function writeparam(id,val) local(mask) (
+ val=floor(val+.5);
+ slider(id)!=val ? (
+  slider(id)=val;ui_revision+=1;
+  mask=1<<(id-1);sliderchange(mask);slider_automate(mask);
+ );
+);
+function finishparam(id) (id>0 ? slider_automate(1<<(id-1),1););
+function applyval(id,val) (writeparam(id,val);finishparam(id););
+function number(id) (
+ editid=id;strcpy(#entry,"");
+);
+function commitnum() local(v,fr) (
+ editid>0 && match("%d",#entry,v) ? (
+ fr=editid>=5 && editid%3==2;
+ applyval(editid,fr ? trimv(v,20,7000) : trimv(v,0,127));
+ );editid=0;
+);
+function plot(x,y,w,h,kind) local(k,j,p,yy,xx,px,py) (
+ k=0;loop(49,
+ j=k/48;p=(k%24)/24;
+ yy=kind==0 ? sin(4*$pi*j) : kind==1 ? 1-4*abs(p-.5) : kind==2 ? (p<.5?1:-1) : kind==3 ? 2*p-1 : sin(k*1.92)*.54+cos(k*2.74)*.43;
+ k==48 && (kind==2 || kind==3) ? yy=kind==2?-1:1;
+ xx=x+w*j;yy=y-h*yy;
+ k>0 ? (ln(px,py,xx,yy);ln(px,py+1,xx,yy+1);w>30 ? ln(px,py+2,xx,yy+2););
+ px=xx;py=yy;k+=1;
+ );
+);
+function bar(x,y,w,id) local(pos) (
+ pos=slider(id)/127*(w-12)+6;
+ ink();gfx_a=.21;box(x,y-2,w,4);red();box(x,y-2,pos,4);
+ ink();box(x+pos-6,y-11,12,22);paper();box(x+pos-4,y-1,8,2);ink();
+ inside(x-3,y-16,w+6,32) ? (
+ down ? (dragid=id;dragx=x;dragwidth=w;writeparam(id,127*trimv((mx-x-6)/(w-12),0,1)););
+ wheel ? applyval(id,trimv(slider(id)+wheel,0,127));
+ );
+);
+function dial(cx,cy,id,f) local(k,a,t,cs,sn,rr) (
+ t=log(f/20)/log(350);
+ ink();k=0;loop(13,
+ a=(k/12-.5)*1.5*$pi;sn=sin(a);cs=cos(a);
+ ln(cx+sn*45,cy-cs*45,cx+sn*49,cy-cs*49);
+ ln(cx+sn*45+1,cy-cs*45,cx+sn*49+1,cy-cs*49);k+=1;
+ );
+ gfx_set(.8,.7,.46,1);k=0;
+ loop(121,a=(k/120-.5)*1.5*$pi;disc(cx+sin(a)*41,cy-cos(a)*41,2.15); k+=1;);
+ red();k=0;loop(floor(120*t)+1,a=(k/120-.5)*1.5*$pi;disc(cx+sin(a)*41,cy-cos(a)*41,2.15);k+=1;);
+ ink();disc(cx,cy,34);
+ a=(t-.5)*1.5*$pi;sn=sin(a);cs=cos(a);paper();rr=15;
+ loop(16,disc(cx+sn*rr,cy-cs*rr,2.3);rr+=1;);ink();
+ inside(cx-54,cy-52,108,91) ? (
+ down ? (dragid=id;startx=mx;starty=my;startf=slider(id););
+ wheel ? applyval(id,trimv(slider(id)+wheel,20,7000));
+ );
+);
+function valtext(x,y,id,f,fs) (
+ editid==id ? (red();sprintf(#out,"%s_",#entry);) :
+ (ink();f!=floor(f) ? sprintf(#out,"%.2f Hz",f) : id>=5 && id%3==2 ? sprintf(#out,"%d Hz",f) : sprintf(#out,"%d",f););
+ label(x,y,fs,#out);
+);
+sc=min(gfx_w/944,gfx_h/592);sc=max(.1,sc);ox=(gfx_w-sc*944)*.5;oy=(gfx_h-sc*592)*.5;
+oldsc!=sc ? (
+ gfx_setfont(1,"Arial",floor(sc*54),'b');
+ gfx_setfont(2,"Arial",floor(sc*13),'b');
+ gfx_setfont(3,"Arial",floor(sc*15),'b');
+ gfx_setfont(4,"Arial",floor(sc*20),'b');
+ gfx_setfont(5,"Georgia",floor(sc*30),'bi');
+ gfx_setfont(6,"Georgia",floor(sc*18),'bi');
+ oldsc=sc;
+);
+mx=(mouse_x-ox)/sc;my=(mouse_y-oy)/sc;held=mouse_cap&1;down=held && !washeld;washeld=held;
+wheel=sign(mouse_wheel);mouse_wheel=0;
+now=time_precise();dt=trimv(now-lasttime,0,.06);lasttime=now;
+ch=gfx_getchar();
+editid ? (
+ down || ch==13 ? commitnum() :
+ ch==27 ? editid=0 :
+ ch==8 ? strcpy_substr(#entry,#entry,0,max(0,strlen(#entry)-1)) :
+ ch>=48 && ch<=57 && strlen(#entry)<4 ? strcat(#entry,sprintf(#digit,"%c",ch));
+);
+!held && dragid ? (finishparam(dragid);dragid=0;);
+held && dragid ? (
+ dragid>=5 && dragid%3==2 ? (
+  dy=starty-my+mx-startx;
+  value=mouse_cap&8 ? startf+dy : startf*exp(log(350)*dy/220);
+  writeparam(dragid,trimv(value,20,7000));
+ ) : writeparam(dragid,127*trimv((mx-dragx-6)/(dragwidth-12),0,1));
+);
+paper();gfx_rect(0,0,gfx_w,gfx_h);ink();
+label(148,40,1,"RAW SIX");label(498,40,2,"S I X - V O I C E   S I G N A L   G E N E R A T O R");label(854,40,5,"Patch34");
+box(25,80,894,2);box(25,516,894,2);
+gfx_getimgdim(0,iw,ih);
+i=0;loop(6,
+ cx=92+i*152;wi=4+i*3;fi=wi+1;vi=wi+2;
+ vv=slider(vi);
+ vv>0 ? 1200[i]=vv;
+ inside(cx-68,89,136,168) && down ? (
+  applyval(vi,vv>0?0:(1200[i]>0?1200[i]:64));vv=slider(vi);
+ );
+ singing=slider1>0 && slider2>0 && vv>0;
+ phaseui=trimv(1300[i]+(singing?1:-1)*dt/.15,0,1);
+ 1300[i]=phaseui;frame=floor(6*phaseui*phaseui*(3-2*phaseui)+.5);
+ birdy=i<3?127:129;
+ iw>0 ? (
+ gfx_a=vv>0?1:.52;gfx_mode=0;
+ gfx_blit(0,1,0,i*264,frame*264,264,264,ox+(cx-67)*sc,oy+birdy*sc,132*sc,132*sc);
+ ) : (red();label(cx,177,3,"Missing PNG"););
+ ink();inside(cx-68,89,136,168) ? red();
+ sprintf(#num,"0%d",i+1);label(cx-52,110,6,#num);vv<=0 ? box(cx-63,110,22,1.5);
+ wkind=slider(wi);
+ singing && frame>=3 ? (
+  red();wy=i==4?141:111;
+  plot(cx+18,wy,43,5+vv*.05,wkind);
+ );
+ ink();i>0 ? (gfx_a=.34;box(cx-76,276,1,221);gfx_a=1;);
+ inside(cx-60,271,120,36) ? (
+ down ? (gfx_x=mouse_x;gfx_y=mouse_y;
+ sel=gfx_showmenu("Sine|Triangle|Square|Saw|Noise");sel>0 ? applyval(wi,sel-1););
+ wheel ? applyval(wi,trimv(wkind+wheel,0,4));
+ red();
+ );
+ gfx_roundrect(ox+(cx-60)*sc,oy+271*sc,120*sc,35*sc,4*sc,1);
+ plot(cx-48,288,23,5,slider(wi));
+ label(cx+6,288,3,slider(wi)==0?"Sine":slider(wi)==1?"Triangle":slider(wi)==2?"Square":slider(wi)==3?"Saw":"Noise");
+ gfx_triangle(ox+(cx+43)*sc,oy+286*sc,ox+(cx+51)*sc,oy+286*sc,ox+(cx+47)*sc,oy+291*sc);
+ freq_ui=slider3 ? quantize_semitone(slider(fi)) : slider(fi);
+ dial(cx,371,fi,freq_ui);
+ down && inside(cx-62,412,124,30) ? number(fi);
+ valtext(cx,426,fi,freq_ui,4);
+ bar(cx-59,465,118,vi);
+ ink();label(cx-44,489,2,"VOL");
+ down && inside(cx+13,481,54,29) ? number(vi);
+ valtext(cx+44,489,vi,vv,3);
+ i+=1;
+);
+ink();box(0,249,944,3);
+down && inside(105,534,126,45) ? applyval(3,1-slider3);
+label(63,554,2,"QUANTIZE");
+gfx_roundrect(ox+108*sc,oy+538*sc,115*sc,34*sc,3*sc,1);
+label(149,555,3,slider3?"Semitone":"Off");
+slider3?red():gfx_set(.61,.54,.37,1);box(191,548,15,14);disc(191,555,7);disc(206,555,7);
+paper();disc(slider3?206:191,555,5);ink();
+label(335,555,2,"MASTER");bar(382,555,179,2);
+down && inside(573,536,64,40) ? number(2);
+valtext(606,555,2,slider2,4);
+down && inside(774,534,145,42) ? applyval(1,1-slider1);
+ink();label(733,555,2,"OUTPUT");
+slider1?red():ink();box(774,534,145,42);paper();disc(809,555,5);label(858,555,3,slider1?"ON":"MUTED");
